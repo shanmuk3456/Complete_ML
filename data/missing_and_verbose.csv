@@ -1,0 +1,5 @@
+id,status,age,income,rating
+1,User Account is Currently Active,24,50000,4.5
+2,Not Available,N/A,?,3.0
+3,Account Suspended Due to Inactivity,-,missing,none
+4,User Account is Currently Active,unknown,72000,999

@@ -1,0 +1,7 @@
+Exported from internal DB
+Generated on 2026-12-23
+---
+emp_id,full_name,department,active
+101,Meera Nair,AI,True
+102,Rohan Das,Cloud,False
+103,Zoya Khan,Security,True

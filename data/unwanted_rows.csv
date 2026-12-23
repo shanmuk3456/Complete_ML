@@ -1,0 +1,8 @@
+# Q4 Sales Report
+date,item,units,revenue
+
+2026-10-01,Pen,10,200
+2026-10-02,Book,5,750
+2026-10-03,Bag,2,1800
+
+TOTAL,,17,2750
